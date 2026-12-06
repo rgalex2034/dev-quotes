@@ -3,7 +3,7 @@
 This program is made for learning purposes on FUSE and specifically with
 the submodule CUSE, to write character devices in user space.
 
-The intention is very simple, create a character device on /dev/quotes
+The intention is very simple, create a character device on `/dev/quotes`
 that, when read, returns a random quote every new line.
 
 ## Build
@@ -15,7 +15,7 @@ As and admin, you can use this command to enable it.
 modprobe cuse
 ```
 
-This kernel module enabled `/dev/cuse` in your filesystem, and
+This kernel module enables `/dev/cuse` in your filesystem, and
 to interact with it, it uses **fuse3** that you should install.
 
 As I'm working with Fedora, as an admin, you can install it with:
@@ -43,7 +43,7 @@ make rebuild
 
 CUSE, and I assume that FUSE, works by providing a main function in
 it's library, which will deal with every complexity of binary the binary
-protocol, parallelism and quirks of talking directly with /dev/cuse.
+protocol, parallelism and quirks of talking directly with `/dev/cuse`.
 
 This make the library expose a configuration to be filled, and forwarding
 arguments from main to it's own main function `cuse_lowlevel_main`.
