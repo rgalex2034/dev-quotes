@@ -3,7 +3,7 @@ OUTPUT = $(BUILD_DIR)/dev-quote
 
 build:
 	mkdir -p $(BUILD_DIR)
-	gcc -lfuse3 -o $(OUTPUT) main.c
+	gcc -o $(OUTPUT) main.c -lfuse3
 
 clean:
 	rm -rf $(BUILD_DIR)
